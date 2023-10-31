@@ -1,15 +1,25 @@
+**Ik heb blijkbaar geen kleurpotloden thuis dus ik heb gewerkt met een blauwe pen en een H2 potlood**
+
 ## Schets 1
+
+Hier laat ik mijn eerste idee van mijn praatplaatje zien, waarbij ik een soort treasure map heb gemaakt naar de 4 grote onderwerpen van FDND, HTML, CSS, JS en Design.
 
 ![Schets1](https://github.com/KaanKalmi/schets-je-ontwikkeling/assets/144000125/6f527ca0-98ce-499e-b7af-306a4e597f1a)
 
 ## Schets 2
 
+Hier zie je mijn tweede praatplaat, het gaat over het feit dat ik nu in een onbekende ruimte zit en steeds meer ontdek net zoals hoe wij als mensen de ruimte ontdekken!
+
 ![Schets2](https://github.com/KaanKalmi/schets-je-ontwikkeling/assets/144000125/94ae1657-4d72-4eb1-8108-28adb93742e5)
 
 ## Schets 3
 
+Ik heb hier een quote gepakt en gewoon getekend, niets bijzonders dus ben ook vrij snel gestopt met het tekenen zoals je ziet.
+
 ![Schets3](https://github.com/KaanKalmi/schets-je-ontwikkeling/assets/144000125/2ea1d449-21c7-49e4-9719-030c29de1486)
 
 ## Uitgewerkte Schets 
+
+Hier zie je mijn tweede praatplaat meer uitgewerkt, het gaat erover dat ik nu in een onbekende ruimte zit en steeds meer ontdek net zoals hoe wij als mensen de ruimte ontdekken! Daarnaast heb ik het ook zo donker mogelijk poberen te maken rondom design, JS en een beetje css maar dat is me niet erg gelukt met een H2 potlood.
 
 ![Uitgewerkte_schets](https://github.com/KaanKalmi/schets-je-ontwikkeling/assets/144000125/f7c44b8f-d67f-42be-b54c-98fdff97d5bc)
