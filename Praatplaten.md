@@ -1,3 +1,14 @@
+### Ideeën voor de praatplaten:
+
+* Treasure map, om te symboliseren dat ik opzoek ben naar de bijpassende skills voor de studie.
+
+* Ruimte vaart, om te symboliseren dat ik in een onbekende ruimte zit en onderweg ben naar verschillende sterren en planeten om erachter te komen wat er allemaal te doen is wat betreft front-end.
+
+* Berg die steeds moeilijker word om te beklimmen, dit moet symboliseren dat er altijd iets nieuws is om te vinden. Hierbij moest ik ook denken aan een aantal quotes namelijk:
+
+ -"Each fresh peak ascended teaches something" Sir Martin Convay
+ -"There is always a higher mountain to climb" Somebody
+
 **Ik heb blijkbaar geen kleurpotloden thuis dus ik heb gewerkt met een blauwe pen en een H2 potlood**
 
 ## Schets 1
