@@ -2,4 +2,6 @@
 
 # [2. Definitions of Done](https://github.com/KaanKalmi/schets-je-ontwikkeling/wiki/DoD)
 
-# [3. Praatplaten](https://github.com/KaanKalmi/schets-je-ontwikkeling/wiki/Praatplaten)
+* [3. Uitgangspunten](https://github.com/KaanKalmi/schets-je-ontwikkeling/wiki/Uitgangspunten)
+
+# [4. Praatplaten](https://github.com/KaanKalmi/schets-je-ontwikkeling/wiki/Praatplaten)
