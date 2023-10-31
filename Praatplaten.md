@@ -1,4 +1,4 @@
-### Ideeën voor de praatplaten:
+# Ideeën voor de praatplaten:
 
 * Treasure map, om te symboliseren dat ik opzoek ben naar de bijpassende skills voor de studie.
 
@@ -8,6 +8,8 @@
 
  -"Each fresh peak ascended teaches something" Sir Martin Convay
  -"There is always a higher mountain to climb" Somebody
+
+# Praatplaten
 
 **Ik heb blijkbaar geen kleurpotloden thuis dus ik heb gewerkt met een blauwe pen en een H2 potlood**
 
