@@ -1,5 +1,5 @@
-# [Opdracht](https://github.com/KaanKalmi/schets-je-ontwikkeling/wiki)
+# [1. Opdracht](https://github.com/KaanKalmi/schets-je-ontwikkeling/wiki)
 
-# [Definitions of Done](https://github.com/KaanKalmi/schets-je-ontwikkeling/wiki/DoD)
+# [2. Definitions of Done](https://github.com/KaanKalmi/schets-je-ontwikkeling/wiki/DoD)
 
-# [Praatplaten](https://github.com/KaanKalmi/schets-je-ontwikkeling/wiki/Praatplaten)
+# [3. Praatplaten](https://github.com/KaanKalmi/schets-je-ontwikkeling/wiki/Praatplaten)
