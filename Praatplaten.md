@@ -41,4 +41,5 @@ en ben ik gewoon het gaan interpreteren in een tekening alleen lukte het mij nie
 
 Hier zie je mijn tweede praatplaat meer uitgewerkt, het gaat erover dat ik nu in een onbekende ruimte zit en steeds meer ontdek net zoals hoe wij als mensen de ruimte ontdekken! Daarnaast heb ik het ook zo donker mogelijk poberen te maken rondom design, JS en een beetje css om te symboliseren dat ik niet zoveel weet erover, jammer genoeg is dit me niet gelukt met een H2 potlood.
 
-![Uitgewerkte_schets](https://github.com/KaanKalmi/schets-je-ontwikkeling/assets/144000125/f7c44b8f-d67f-42be-b54c-98fdff97d5bc)
+![279480172-f7c44b8f-d67f-42be-b54c-98fdff97d5bc](https://github.com/KaanKalmi/schets-je-ontwikkeling/assets/144000125/5ec02edc-815e-4f99-9693-3eeea8071b17)
+
