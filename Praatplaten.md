@@ -7,9 +7,9 @@
 
 * Berg die steeds moeilijker word om te beklimmen, dit moet symboliseren dat er altijd iets nieuws is om te vinden. Hierbij moest ik ook denken aan een aantal quotes namelijk:
 
- -"Each fresh peak ascended teaches something" ~Sir Martin Convay
+> "Each fresh peak ascended teaches something" ~Sir Martin Convay
 
- -"There is always a higher mountain to climb" ~Somebody, one day, at a time 
+>  "There is always a higher mountain to climb" ~Somebody, one day, at a time 
 
 # Praatplaten
 
@@ -30,7 +30,9 @@ Hier zie je mijn tweede praatplaat, het gaat over het feit dat ik nu in een onbe
 
 ## Schets 3
 
-Ik heb hier een quote gepakt en gewoon getekend, niets bijzonders dus ben ook vrij snel gestopt met het tekenen zoals je ziet.
+Ik heb hier een quote ( > "There is always a higher mountain to climb" )
+
+gepakt en gewoon getekend, niets bijzonders dus ben ook vrij snel gestopt met het tekenen zoals je ziet.
 
 ![Schets3](https://github.com/KaanKalmi/schets-je-ontwikkeling/assets/144000125/2ea1d449-21c7-49e4-9719-030c29de1486)
 
