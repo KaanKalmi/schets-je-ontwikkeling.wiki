@@ -30,9 +30,10 @@ Hier zie je mijn tweede praatplaat, het gaat over het feit dat ik nu in een onbe
 
 ## Schets 3
 
-Ik heb hier een quote ( > "There is always a higher mountain to climb" )
+Ik heb hier de volgende quote gebruikt:
+>  "There is always a higher mountain to climb" 
 
-gepakt en gewoon getekend, niets bijzonders dus ben ook vrij snel gestopt met het tekenen zoals je ziet.
+en ben ik gewoon het gaan interpreteren in een tekening alleen lukte het mij niet, daardoor ben ik ook vrij snel gestopt met het tekenen zoals je ziet.
 
 ![Schets3](https://github.com/KaanKalmi/schets-je-ontwikkeling/assets/144000125/2ea1d449-21c7-49e4-9719-030c29de1486)
 
