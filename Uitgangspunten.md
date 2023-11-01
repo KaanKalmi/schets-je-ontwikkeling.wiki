@@ -12,7 +12,7 @@ Tot slot zie je dat er een atoombom is ontploft, dit heb ik erin gezet eigenlijk
 
 ### Progressie
 
-* Coding skills: Mijn Coding skills worden steeds beter.
+** Coding skills: Mijn Coding skills worden steeds beter.
 
 * Documenteren: Ik heb geleerd om beter te documenteren in de wiki, zodat ik gestructureerder te werk kan gaan.
 
