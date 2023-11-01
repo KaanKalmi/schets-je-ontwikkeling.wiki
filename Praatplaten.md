@@ -7,8 +7,8 @@
 
 * Berg die steeds moeilijker word om te beklimmen, dit moet symboliseren dat er altijd iets nieuws is om te vinden. Hierbij moest ik ook denken aan een aantal quotes namelijk:
 
- -"Each fresh peak ascended teaches something" Sir Martin Convay
- -"There is always a higher mountain to climb" Somebody
+ -"Each fresh peak ascended teaches something" ~Sir Martin Convay
+ -"There is always a higher mountain to climb" ~Somebody, one day, at a time 
 
 # Praatplaten
 
