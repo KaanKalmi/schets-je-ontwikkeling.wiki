@@ -1,5 +1,7 @@
 ### Tijdlijn
 
+Ik heb mijn ervaring proberen te tekenen door middel van dansende mensen in het begin waarbij ik aantoon dat ik nog niet met de juiste mentaliteit begon bij FDND, en vervolgens langzamerhand serieuzer word. Dit zie je aan de stickman die loopt met zijn tas richting semester 2. Daarna zie je dat ik zit te strijden om JS te leren (hierbij zie je ook dat er een oorlog aan de hand is), maar zodra ik de basics weet zie je weet hetzelfde poppetje als in semester 2 die dan zicht krijgt op de rest dat voor hem ligt. Vervolgens zie je dat ik samen met iemand anders zit te discussieren of iets, wat aantoont dat ik mijn communicatie skills verhoog. Richting het einde zie je dat ik op een snellere tempo (bijvoorbeeld in een auto) de kennis oppak van FDND zodat ik als freelancer kan werken in het vakgebied. Tot slot zie je dat er een atoombom is ontploft, dit heb ik erin gezet eigenlijk puur om te zeggen "I went out with a bang".
+
 ![Tijdlijn](https://github.com/KaanKalmi/schets-je-ontwikkeling/assets/144000125/02078c27-83eb-4b45-b30b-462b9759fadc)
 
 ### Progressie
