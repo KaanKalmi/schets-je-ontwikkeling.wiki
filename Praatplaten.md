@@ -13,7 +13,7 @@
 
 # Praatplaten
 
-**Ik heb blijkbaar geen kleurpotloden thuis dus ik heb gewerkt met een blauwe pen en een H2 potlood**
+**Ik heb geen kleurpotloden of stiften thuis, dus ik heb alleen kunnen werken met een blauwe pen en een H2 potlood**
 
 ## Schets 1
 
