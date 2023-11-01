@@ -35,6 +35,6 @@ Ik heb hier een quote gepakt en gewoon getekend, niets bijzonders dus ben ook vr
 
 ## Uitgewerkte Schets 
 
-Hier zie je mijn tweede praatplaat meer uitgewerkt, het gaat erover dat ik nu in een onbekende ruimte zit en steeds meer ontdek net zoals hoe wij als mensen de ruimte ontdekken! Daarnaast heb ik het ook zo donker mogelijk poberen te maken rondom design, JS en een beetje css om te symboliseren dat ik niet zoveel weet erover, maar dat is me niet erg gelukt met een H2 potlood.
+Hier zie je mijn tweede praatplaat meer uitgewerkt, het gaat erover dat ik nu in een onbekende ruimte zit en steeds meer ontdek net zoals hoe wij als mensen de ruimte ontdekken! Daarnaast heb ik het ook zo donker mogelijk poberen te maken rondom design, JS en een beetje css om te symboliseren dat ik niet zoveel weet erover, jammer genoeg is dit me niet gelukt met een H2 potlood.
 
 ![Uitgewerkte_schets](https://github.com/KaanKalmi/schets-je-ontwikkeling/assets/144000125/f7c44b8f-d67f-42be-b54c-98fdff97d5bc)
