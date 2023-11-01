@@ -1,3 +1,7 @@
+# Tijdlijn
+
+![Tijdlijn](https://github.com/KaanKalmi/schets-je-ontwikkeling/assets/144000125/70bd2fb4-9d53-4461-ac5d-ccd5d66c5650)
+
 # Ideeën voor de praatplaten:
 
 * Treasure map, om te symboliseren dat ik opzoek ben naar de bijpassende skills voor de studie.
