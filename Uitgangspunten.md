@@ -1,3 +1,7 @@
+### Tijdlijn
+
+![Tijdlijn](https://github.com/KaanKalmi/schets-je-ontwikkeling/assets/144000125/02078c27-83eb-4b45-b30b-462b9759fadc)
+
 ### Progressie
 
 * Coding skills: Mijn Coding skills worden steeds beter.
