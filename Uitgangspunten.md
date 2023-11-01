@@ -32,6 +32,8 @@ Tot slot zie je dat er een atoombom is ontploft, dit heb ik erin gezet eigenlijk
 
 * Tempo: De studie vereist **soms** een snel tempo van werken (zoals deze opdracht), wat een uitdaging kan zijn.
 
+* Vastlopen: Ik merk dat ik soms vast loop bij een fase van de DLC, bijvoorbeeld bij ontwerpen (zie [project](https://github.com/KaanKalmi/all-human-accessible-website) )
+
 ### Wat kan beter?
 
 * Concentratie: Ik merk dat ik moeite heb met het concentreren tijdens de uitleg, omdat het soms te langdradig word gemaakt.
