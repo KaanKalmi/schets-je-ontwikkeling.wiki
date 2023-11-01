@@ -10,6 +10,8 @@ Ik heb mijn ervaring proberen te tekenen door middel van dansende mensen in het 
 
 * Documenteren: Ik heb geleerd om beter te documenteren in de wiki, zodat ik gestructureerder te werk kan gaan.
 
+* Creativiteit: Ik heb gemerkt dat mijn creativiteit is gestegen sinds ik ben begonnen met FDND, dit komt doordat ik telkens word uigedaagt om iets moet tekenen/designen.
+
 ### Wat ging er goed?
 
 * Probleemoplossend werken: Ik heb ontdekt dat ik best probleemoplossend te werk kan gaan, dit motiveert mij als ik vast loop met een onderdeel en het dan zelf oplos.
@@ -29,3 +31,5 @@ Ik heb mijn ervaring proberen te tekenen door middel van dansende mensen in het 
 * Concentratie: Ik merk dat ik moeite heb met het concentreren tijdens de uitleg, omdat het soms te langdradig word gemaakt.
 
 * Uitstelgedrag: Ik moet minder uitstelgedrag vertonen, ik merk namelijk bij mezelf dat ik steeds vaker begin uit te stellen van bijvoorbeeld het documenteren.
+
+* Designing: Ik merk dat mijn designs nogsteeds niet op niveau zijn, daarom besteed ik dus meer tijd aan designen dan coderen de afgelopen 2 weken.
